@@ -1,14 +1,16 @@
 CivicLens
 
 
+
 CivicLens makes local government hearings easier to follow. It syncs hearing videos and transcripts from YouTube, uses an LLM to summarize each hearing, groups public comments by theme, and generates accountability summaries. Residents can see what was discussed and what the public said without watching hours of video.
 
+Team project. CivicLens was built by a 5-person team of UTRGV computer science students at the UTRGV ML/AI Hackathon 2026, where it won 1st place.
 
 Features
 Hearing sync: pulls hearing transcripts with the YouTube Transcript API, kept in sync with the video timeline
 AI summaries: summarizes hearings and public comments using Groq (LLaMA 3.3 70B)
 Comment clustering: groups public comments by theme, shown in an interactive Cytoscape.js visualization
-Accountability summaries: short, readable takeaways for each hearing
+Accountability scoring: compares government decisions against public comments and labels each one as aligned, partial, or diverged
 User roles: Admin, Citizen, and Guest accounts with authentication
 Deployment: Dockerized Flask + PostgreSQL, live on Render with CI/CD
 Tech Stack
@@ -56,11 +58,14 @@ CivicLens/
 ├── Dockerfile
 ├── docker-compose.yml
 └── requirements.txt
-## Team
+Team
 
-Built collaboratively at the **UTRGV ML/AI Hackathon 2026** by:
-- Gabriel Quiroga
-- Luis Garcia
-- Josue Torres
-- Ryan Martinez
-- Emiliano Prado
+Built at the UTRGV ML/AI Hackathon 2026 by:
+
+Gabriel Quiroga
+Luis Garcia
+Josue Torres
+Ryan Martinez
+Emiliano Prado
+
+Josue Torres · CS @ UTRGV · josuetorresz9804@gmail.com
