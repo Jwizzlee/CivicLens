@@ -56,3 +56,11 @@ CivicLens/
 ├── Dockerfile
 ├── docker-compose.yml
 └── requirements.txt
+## Team
+
+Built collaboratively at the **UTRGV ML/AI Hackathon 2026** by:
+- Gabriel Quiroga
+- Luis Garcia
+- Josue Torres
+- Ryan Martinez
+- Emiliano Prado
